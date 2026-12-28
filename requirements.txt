@@ -1,0 +1,26 @@
+# Holocron — content extraction pipeline dependencies
+
+# Article extraction (primary)
+trafilatura>=1.12.0
+
+# Article extraction fallback — Mozilla Readability port (uses Readability.js
+# when Node is available, pure-Python parser otherwise)
+readabilipy>=0.3.0
+
+# YouTube transcripts + metadata
+yt-dlp>=2025.1.1
+
+# Research papers
+arxiv>=2.1.0
+
+# HTTP (GitHub API, generic fetches)
+requests>=2.32.0
+
+# Reasoning layer — OpenAI-compatible client (NVIDIA NIM / GMI / etc.)
+openai>=1.50.0
+
+# YAML serialization for .md frontmatter
+pyyaml>=6.0
+
+# Load .env for local API keys (NVIDIA_API_KEY, etc.)
+python-dotenv>=1.0.0

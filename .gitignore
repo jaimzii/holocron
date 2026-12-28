@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+queue/*.json
+vault/**/*.md
+.env
+secrets/
+
+# Backlog calibration (personal URLs + mutable state)
+backlog/source/*.csv
+backlog/manifest.json
+backlog/reports/classifications.csv
